@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Scripture Link (经纬)
 
-## Getting Started
+结合极简美学、社交搭子与游戏化成长体系的年轻化圣经学习平台。
 
-First, run the development server:
+## 核心功能
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **沉浸式中英阅读器**：支持 NIV / 和合本对照，极简流式布局。
+- **灵感胶囊**：10+ 款高审美模版，一键生成美图分享。
+- **灵性花园**：游戏化打卡系统，见证生命的成长。
+- **语义搜索**：心情搜索功能，找到此时此刻最适合你的经文。
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 技术栈
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **框架**: [Next.js 15+](https://nextjs.org/)
+- **样式**: [Tailwind CSS](https://tailwindcss.com/)
+- **动画**: [Framer Motion](https://www.framer.com/motion/)
+- **图标**: [Lucide React](https://lucide.dev/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 快速开始
 
-## Learn More
+### 本地开发
 
-To learn more about Next.js, take a look at the following resources:
+1. 安装依赖:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. 启动开发服务器:
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. 访问 [http://localhost:3000](http://localhost:3000) 查看结果。
 
-## Deploy on Vercel
+## 部署到 Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 方法一：通过 GitHub (推荐)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. 在 GitHub 上创建一个新的私有或公开仓库。
+2. 将本地代码推送到 GitHub:
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git branch -M main
+   git remote add origin <你的仓库地址>
+   git push -u origin main
+   ```
+3. 登录 [Vercel](https://vercel.com/)。
+4. 点击 "Add New Project"，导入刚才创建的 GitHub 仓库。
+5. 点击 "Deploy"，等待 1-2 分钟即可完成发布。
+
+### 方法二：通过 Vercel CLI
+
+1. 全局安装 Vercel CLI:
+   ```bash
+   npm i -g vercel
+   ```
+2. 在项目根目录运行部署命令:
+   ```bash
+   vercel
+   ```
+3. 按照终端提示完成登录和项目配置。
+4. 部署完成后，运行以下命令发布到生产环境:
+   ```bash
+   vercel --prod
+   ```
+
+---
+
+> **Scripture Link**: 这不仅是一个阅读器，更是一个“灵魂的数字栖息地”。
